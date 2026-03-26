@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يوسف سلمي | مصمم مواقع بالذكاء الاصطناعي</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#10b981', 
+                            DEFAULT: '#059669', 
+                            dark: '#047857', 
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(to right, #34d399, #059669);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(31, 41, 55, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(75, 85, 99, 0.4);
+        }
+        .ai-glow {
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.02); opacity: 0.9; }
+        }
+        .ai-badge { animation: pulse-soft 3s infinite; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #111827; }
+        ::-webkit-scrollbar-thumb { background: #059669; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased selection:bg-brand selection:text-white">
+
+    <!-- Navbar -->
+    <nav id="mainNav" class="fixed w-full z-50 transition-all duration-300 py-4 glass-card border-none">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold text-white tracking-wider">يوسف <span class="text-brand-light">سلمي</span></a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8 space-x-reverse">
+                        <a href="#home" class="hover:text-brand-light px-3 py-2 rounded-md text-sm font-semibold transition">الرئيسية</a>
+                        <a href="#ai-tools" class="text-brand-light hover:text-white px-3 py-2 rounded-md text-sm font-bold flex items-center gap-1">✨ أدوات ذكية</a>
+                        <a href="#services" class="hover:text-brand-light px-3 py-2 rounded-md text-sm font-semibold transition">خدماتي</a>
+                        <a href="#portfolio" class="hover:text-brand-light px-3 py-2 rounded-md text-sm font-semibold transition">أعمالي</a>
+                        <a href="https://wa.me/201050054997" target="_blank" class="bg-brand hover:bg-brand-dark text-white px-6 py-2 rounded-full text-sm font-bold transition shadow-lg shadow-brand/30">تواصل معي</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-gray-300 hover:text-white outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-screen flex items-center">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-0 right-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-brand-dark/10 blur-[100px] rounded-full"></div>
+            <div class="absolute bottom-0 left-0 w-[300px] md:w-[500px] h-[300px] md:h-[500px] bg-blue-900/10 blur-[100px] rounded-full"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="ai-badge inline-block px-4 py-1.5 mb-6 rounded-full bg-brand/10 border border-brand/30">
+                <span class="text-brand-light font-bold tracking-wider uppercase text-xs">✨ مدعوم بتقنيات Gemini 2.5 للجيل القادم</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight">
+                حوّل رؤيتك إلى <br />
+                <span class="gradient-text">تحفة تقنية ذكية</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-lg md:text-xl text-gray-300 mb-10 leading-relaxed">
+                لا أصمم مجرد مواقع، بل أبني أنظمة ذكية تتفاعل مع عملائك وتنمو مع مشروعك باستخدام أحدث تقنيات الذكاء الاصطناعي.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#ai-tools" class="flex items-center justify-center gap-2 bg-white text-brand-dark hover:bg-gray-100 px-8 py-4 rounded-full text-lg font-bold transition-all transform hover:scale-105 shadow-xl">
+                    ✨ جرب الأدوات الذكية
+                </a>
+                <a href="https://wa.me/201050054997" target="_blank" class="flex items-center justify-center gap-2 bg-brand hover:bg-brand-light text-white px-8 py-4 rounded-full text-lg font-bold transition-all shadow-lg shadow-brand/40">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    ابدأ مشروعك الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✨ AI TOOLS SECTION ✨ -->
+    <section id="ai-tools" class="py-24 bg-gray-900 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-white mb-4">مختبر <span class="text-brand-light">يوسف الذكي</span> ✨</h2>
+                <p class="text-gray-400 text-lg">جرب قوة الذكاء الاصطناعي التي سأضيفها لموقعك أو مشروعك</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <div class="glass-card ai-glow p-6 md:p-8 rounded-[2rem] relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+                            ✨ كاتب المحتوى الذكي
+                        </h3>
+                        <p class="text-gray-400 mb-6 text-sm">اكتب اسم مشروعك ونشاطه، وسأقوم بتوليد وصف احترافي لموقعك فوراً.</p>
+                        
+                        <div class="space-y-4">
+                            <input id="ai-project-name" type="text" placeholder="اسم المشروع" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:border-brand outline-none transition">
+                            <textarea id="ai-project-desc" rows="3" placeholder="ماذا تقدم؟" class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:border-brand outline-none transition"></textarea>
+                            <button onclick="generateAIContent()" id="gen-btn" class="w-full bg-brand hover:bg-brand-light text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 disabled:opacity-50">
+                                <span>✨ توليد الوصف الذكي</span>
+                            </button>
+                        </div>
+                        
+                        <div id="ai-result-box" class="mt-6 p-4 bg-gray-800/50 rounded-xl border border-gray-700 hidden">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs text-brand-light font-bold">النتيجة الذكية:</span>
+                                <button onclick="copyToClipboard('ai-result-text')" class="text-gray-500 hover:text-white text-xs"><i class="fas fa-copy"></i> نسخ</button>
+                            </div>
+                            <p id="ai-result-text" class="text-gray-200 text-sm leading-relaxed italic"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card ai-glow p-6 md:p-8 rounded-[2rem] relative overflow-hidden border-blue-500/30">
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold text-white mb-4 flex items-center gap-2 text-blue-400">
+                            ✨ منسق المنيو الذكي
+                        </h3>
+                        <p class="text-gray-400 mb-6 text-sm">ضع قائمة أصناف عشوائية وسأحولها إلى منيو احترافي بأسماء جذابة.</p>
+                        
+                        <div class="space-y-4">
+                            <textarea id="ai-menu-input" rows="5" placeholder="اكتب الأصناف هنا..." class="w-full bg-gray-800 border border-gray-700 rounded-xl px-4 py-3 text-white focus:border-blue-500 outline-none transition"></textarea>
+                            <button onclick="optimizeMenu()" id="menu-btn" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 disabled:opacity-50">
+                                <span>✨ تحسين قائمة الطعام</span>
+                            </button>
+                        </div>
+                        
+                        <div id="menu-result-box" class="mt-6 p-4 bg-gray-800/50 rounded-xl border border-gray-700 hidden">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs text-blue-400 font-bold">المنيو المقترح:</span>
+                                <button onclick="copyToClipboard('menu-result-text')" class="text-gray-500 hover:text-white text-xs"><i class="fas fa-copy"></i> نسخ</button>
+                            </div>
+                            <div id="menu-result-text" class="text-gray-200 text-sm leading-relaxed whitespace-pre-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 bg-gray-950/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">أكثر من مجرد تصميم</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
+                <div class="p-8 glass-card rounded-2xl border-none">
+                    <div class="w-14 h-14 bg-brand/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-magic text-brand-light text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-white">تكامل الذكاء الاصطناعي</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">دمج شات بوت وأنظمة ذكية في موقعك لخدمة عملائك آلياً والرد على استفساراتهم.</p>
+                </div>
+                <div class="p-8 glass-card rounded-2xl border-none">
+                    <div class="w-14 h-14 bg-blue-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-qrcode text-blue-400 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-white">منيو QR تفاعلي</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">منيو ذكي يحلل طلبات العملاء ويقترح الأطباق الأكثر طلباً.</p>
+                </div>
+                <div class="p-8 glass-card rounded-2xl border-none">
+                    <div class="w-14 h-14 bg-purple-500/10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-bolt text-purple-400 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3 text-white">سرعة وأداء فائق</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">تحسين الأداء لضمان أفضل تجربة مستخدم وتصدر نتائج البحث SEO.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="py-24 text-center bg-gray-900">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-4xl font-black mb-6 text-white">جاهز لامتلاك موقع ذكي؟</h2>
+            <a href="https://wa.me/201050054997" target="_blank" class="inline-flex items-center gap-3 bg-[#25D366] px-10 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:scale-105 transition-all text-white">
+                <i class="fab fa-whatsapp text-3xl"></i> تواصل معي عبر واتساب
+            </a>
+            <p class="mt-12 text-gray-500 text-sm">يوسف سلمي - متخصص تطوير الويب بالذكاء الاصطناعي</p>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-gray-950 text-center border-t border-gray-800">
+        <p class="text-gray-600 text-sm">© 2024 جميع الحقوق محفوظة لـ يوسف سلمي</p>
+    </footer>
+
+    <!-- 🤖 YoussefBot Chat Widget -->
+    <div id="chatbot-container" class="fixed bottom-6 left-6 z-[90] flex flex-col items-start">
+        <div id="chat-window" class="hidden mb-4 w-[calc(100vw-3rem)] max-w-sm glass-card rounded-2xl border-brand/30 overflow-hidden flex flex-col shadow-2xl transition-all duration-300 transform origin-bottom-left h-[450px]">
+            <div class="bg-brand-dark/90 p-4 border-b border-brand/30 flex justify-between items-center backdrop-blur-md">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <div class="w-10 h-10 rounded-full bg-brand flex items-center justify-center text-white font-bold text-lg">ي</div>
+                        <div class="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-brand-dark rounded-full"></div>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold text-sm">يوسف بوت ✨</h4>
+                        <p class="text-brand-light text-xs font-semibold">المساعد الذكي لـ يوسف سلمي</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-gray-300 hover:text-white transition bg-white/10 w-8 h-8 rounded-full flex items-center justify-center">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div id="chat-messages" class="flex-1 p-4 overflow-y-auto flex flex-col gap-4 bg-gray-900/80">
+                <div class="flex gap-2 w-max max-w-[90%]">
+                    <div class="w-8 h-8 rounded-full bg-brand flex-shrink-0 flex items-center justify-center text-white text-sm mt-1 shadow-md">ي</div>
+                    <div class="bg-gray-800 text-white p-3.5 rounded-2xl rounded-tr-none text-sm border border-gray-700 shadow-sm">
+                        مرحباً بك! 👋 <br><br>أنا "يوسف بوت"، خبير المبيعات والذكاء الاصطناعي. كيف يمكنني مساعدتك في تطوير مشروعك اليوم؟ هل ترغب في موقع يحقق لك أرباحاً حقيقية؟
+                    </div>
+                </div>
+            </div>
+            
+            <div class="p-3 bg-gray-800 border-t border-gray-700 flex gap-2 items-center">
+                <input type="text" id="chat-input" placeholder="اكتب رسالتك هنا..." class="flex-1 bg-gray-900 text-white text-sm rounded-xl px-4 py-3 outline-none border border-gray-700 focus:border-brand transition" onkeypress="handleChatKeyPress(event)">
+                <button onclick="sendChatMessage()" id="chat-send-btn" class="w-11 h-11 rounded-xl bg-brand hover:bg-brand-light text-white flex items-center justify-center transition flex-shrink-0 disabled:opacity-50">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <button id="chat-toggle-btn" onclick="toggleChat()" class="w-16 h-16 rounded-full bg-brand hover:bg-brand-light text-white shadow-[0_0_20px_rgba(16,185,129,0.4)] flex items-center justify-center text-3xl transition-all transform hover:scale-110 ai-badge z-50">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <div id="msg-box" class="fixed bottom-10 left-1/2 -translate-x-1/2 z-[100] px-6 py-3 rounded-full bg-gray-800 border border-brand/50 text-white text-sm shadow-2xl transition-all duration-300 opacity-0 pointer-events-none">
+        تم النسخ!
+    </div>
+
+    <script>
+        const apiKey = ""; 
+
+        async function fetchWithRetry(url, options, maxRetries = 5) {
+            let delay = 1000;
+            for (let i = 0; i < maxRetries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.ok) return await response.json();
+                    if (response.status === 429 || response.status >= 500) {
+                        throw new Error(`Server status: ${response.status}`);
+                    }
+                    return await response.json();
+                } catch (err) {
+                    if (i === maxRetries - 1) throw err;
+                    await new Promise(res => setTimeout(res, delay));
+                    delay *= 2;
+                }
+            }
+        }
+
+        async function callGemini(promptText) {
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: promptText }] }],
+                systemInstruction: { 
+                    parts: [{ text: "أنت مساعد ذكي لخبير تطوير المواقع 'يوسف سلمي'. رد دائماً بالعربية بأسلوب تسويقي مقنع." }] 
+                }
+            };
+            try {
+                const data = await fetchWithRetry(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                return data.candidates?.[0]?.content?.parts?.[0]?.text || "عذراً، جرب مرة أخرى.";
+            } catch (e) { return "خطأ في الاتصال."; }
+        }
+
+        async function generateAIContent() {
+            const n = document.getElementById('ai-project-name').value;
+            const d = document.getElementById('ai-project-desc').value;
+            if(!n || !d) return showMessage("أكمل البيانات");
+            const btn = document.getElementById('gen-btn');
+            btn.disabled = true;
+            const res = await callGemini(`وصف تسويقي لـ ${n} الذي يقدم ${d}`);
+            document.getElementById('ai-result-text').innerText = res;
+            document.getElementById('ai-result-box').classList.remove('hidden');
+            btn.disabled = false;
+        }
+
+        async function optimizeMenu() {
+            const i = document.getElementById('ai-menu-input').value;
+            if(!i) return;
+            const btn = document.getElementById('menu-btn');
+            btn.disabled = true;
+            const res = await callGemini(`حول هذه القائمة لمنيو فخم: ${i}`);
+            document.getElementById('menu-result-text').innerText = res;
+            document.getElementById('menu-result-box').classList.remove('hidden');
+            btn.disabled = false;
+        }
+
+        function copyToClipboard(id) {
+            const t = document.getElementById(id).innerText;
+            const el = document.createElement('textarea');
+            el.value = t;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            showMessage("تم النسخ!");
+        }
+
+        function showMessage(m) {
+            const b = document.getElementById('msg-box');
+            b.innerText = m;
+            b.style.opacity = '1';
+            setTimeout(() => b.style.opacity = '0', 2000);
+        }
+
+        let chatHistory = [];
+        function toggleChat() {
+            const w = document.getElementById('chat-window');
+            w.classList.toggle('hidden');
+        }
+
+        function handleChatKeyPress(e) { if(e.key === 'Enter') sendChatMessage(); }
+
+        async function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const msg = input.value.trim();
+            if(!msg) return;
+
+            appendMessage(msg, 'user');
+            input.value = '';
+            const btn = document.getElementById('chat-send-btn');
+            btn.disabled = true;
+
+            // تحديث التاريخ
+            chatHistory.push({ role: "user", parts: [{ text: msg }] });
+
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            
+            // إصلاح هيكل الـ Payload ليتوافق تماماً مع Gemini 2.5
+            const payload = {
+                contents: chatHistory,
+                systemInstruction: { 
+                    role: "system",
+                    parts: [{ text: "أنت 'يوسف بوت'، بائع محترف ومقنع جداً لخدمات يوسف سلمي. أجب على أي سؤال بذكاء، ثم اربطه بضرورة إنشاء موقع ذكي بالذكاء الاصطناعي مع يوسف سلمي لتوفير المال وزيادة الأرباح. كن حماسياً ووجه العميل دائماً للواتساب في نهاية ردك." }] 
+                }
+            };
+
+            try {
+                const data = await fetchWithRetry(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                
+                const reply = data.candidates?.[0]?.content?.parts?.[0]?.text || "حدث خطأ بسيط، تواصل مع يوسف عبر الواتساب مباشرة!";
+                appendMessage(reply, 'model');
+                chatHistory.push({ role: "model", parts: [{ text: reply }] });
+            } catch (e) {
+                appendMessage(" 01050054997أعتذر، يبدو أن هناك ضغطاً. الأفضل مراسلة يوسف سلمي عبر الواتساب الآن!", 'model');
+            } finally {
+                btn.disabled = false;
+            }
+        }
+
+        function appendMessage(t, s) {
+            const c = document.getElementById('chat-messages');
+            const d = document.createElement('div');
+            const formatted = t.replace(/\*\*(.*?)\*\*/g, '<b>$1</b>').replace(/\n/g, '<br>');
+            d.className = s === 'user' ? "flex self-end flex-row-reverse gap-2 max-w-[90%]" : "flex gap-2 max-w-[90%]";
+            d.innerHTML = s === 'user' ? 
+                `<div class="bg-brand text-white p-3 rounded-2xl rounded-tl-none text-sm shadow">${formatted}</div>` :
+                `<div class="w-8 h-8 rounded-full bg-brand flex-shrink-0 flex items-center justify-center text-white text-xs">ي</div><div class="bg-gray-800 text-white p-3 rounded-2xl rounded-tr-none text-sm border border-gray-700 shadow">${formatted}</div>`;
+            c.appendChild(d);
+            c.scrollTop = c.scrollHeight;
+        }
+    </script>
+</body>
+</html>
